@@ -7,7 +7,6 @@
   <!-- AI / ML -->
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
   <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/scikitlearn.svg" height="48" width="48" />
-  <img src="https://streamlit.io/images/brand/streamlit-logo-primary-colormark-lighttext.png" height="48" />
   <br>
   <!-- Tools & Platforms -->
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
