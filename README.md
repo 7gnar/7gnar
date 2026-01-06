@@ -1,16 +1,32 @@
-## Hi there 👋
+# Venkat 
+## 🛠 Tech Stack  
+<p align="center">
+  <!-- Programming Languages -->
+  <img src="https://skillicons.dev/icons?i=c,java,python,javascript" />
+  <br>
+  <!-- AI / ML -->
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
+  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/scikitlearn.svg" height="48" width="48" />
+  <img src="https://streamlit.io/images/brand/streamlit-logo-primary-colormark-lighttext.png" height="48" />
+  <br>
+  <!-- Tools & Platforms -->
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+</p>
 
-<!--
-**7gnar/7gnar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
+## 👨‍💻 About Me  
+- 🎓 I’m a Pre-Final Year Computer Science student passionate about *AI,Web Development, and Prompt Engineering*  
+- 🌱 Currently learning *IoT Integration, Frontend Development*  
+- 💡 Love solving problems & building impactful projects  
+- 📫 Find me at: *venkatdharan@gmail.com*  
 
-Here are some ideas to get you started:
+---
+## 🏆 Achievements  
+- 📜 Certifications: SRIP 2025: Vit Chennai
+- Participated in VCT Esports Manager Hackathon organised by Devpost
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🤝 Connect With Me  
+<p align="center">
+  <a href="https://www.x.com/gnarVLR"><img src="https://penji.co/twitters-new-x-logo/"/></a>
+</p>
