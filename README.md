@@ -5,7 +5,7 @@
   <img src="https://skillicons.dev/icons?i=c,java,python,javascript" />
   <br>
   <!-- AI / ML -->
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
+  <img src="https://skillicons.dev/icons?i=pytorch" />
   <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/scikitlearn.svg" height="48" width="48" />
   <br>
   <!-- Tools & Platforms -->
